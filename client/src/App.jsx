@@ -1,4 +1,5 @@
 import { lazy, Suspense } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 
 const Admin = lazy(() => import('./pages/Admin'));
 const Site = lazy(() => import('./Site'));
@@ -21,7 +22,12 @@ function NotFound() {
 export default function App() {
   const path = location.pathname;
 
-  if (path === '/admin' || path.startsWith('/admin/')) return <Suspense fallback={null}><Admin /></Suspense>;
-  if (path !== '/' && path !== '/index.html') return <Suspense fallback={null}><NotFound /></Suspense>;
-  return <Suspense fallback={null}><Site /></Suspense>;
+  return (
+    <>
+      {(path === '/admin' || path.startsWith('/admin/')) && <Suspense fallback={null}><Admin /></Suspense>}
+      {(path !== '/' && path !== '/index.html' && !path.startsWith('/admin')) && <Suspense fallback={null}><NotFound /></Suspense>}
+      {(path === '/' || path === '/index.html') && <Suspense fallback={null}><Site /></Suspense>}
+      <Analytics />
+    </>
+  );
 }
