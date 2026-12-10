@@ -27,7 +27,8 @@ export const CONFIG={
     'Smart Triage separates harmless UI edits from genuine regressions.'
    ],
    github:e.VITE_NEURALX_GITHUB||'https://github.com/codewithabhii1210/HackWave-neuralx',
-   live:e.VITE_NEURALX_LIVE||'https://hackwave-neuralx.vercel.app'
+   live:e.VITE_NEURALX_LIVE||'https://hackwave-neuralx.vercel.app',
+   image:'/projects/neuralx.jpg'
   },
   {
    id:'sevenheaven',
@@ -44,7 +45,8 @@ export const CONFIG={
     'JWT authentication with an admin panel for products and orders.'
    ],
    github:e.VITE_SEVENHEAVEN_GITHUB||'https://github.com/codewithabhii1210/sevenheaven.',
-   live:e.VITE_SEVENHEAVEN_LIVE||'https://sevenheaven-plum.vercel.app'
+   live:e.VITE_SEVENHEAVEN_LIVE||'https://sevenheaven-plum.vercel.app',
+   image:'/projects/sevenheaven.jpg'
   },
   {
    id:'sehatsaarthi',
@@ -62,7 +64,8 @@ export const CONFIG={
     'Multilingual interface with i18next for rural reach.'
    ],
    github:e.VITE_SEHATSAARTHI_GITHUB||'https://github.com/codewithabhii1210/SehatSaarthi',
-   live:e.VITE_SEHATSAARTHI_LIVE||'https://sehatsaarthi-app.vercel.app'
+   live:e.VITE_SEHATSAARTHI_LIVE||'https://sehatsaarthi-app.vercel.app',
+   image:'/projects/sehatsaarthi.jpg'
   }
  ]
 };
