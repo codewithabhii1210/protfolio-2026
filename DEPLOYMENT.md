@@ -44,6 +44,7 @@ Server side (stored as secrets):
 | `MONGO_URI` | MongoDB Atlas connection string, including the database name (e.g. `...mongodb.net/portfolio`) |
 | `JWT_SECRET` | Long random string used to sign admin tokens |
 | `ADMIN_EMAIL` / `ADMIN_PASSWORD` | Credentials created by the seed script |
+| `GITHUB_USERNAME` | Username whose contribution calendar the Journey section renders (defaults to `codewithabhii1210`) |
 | `CLOUDINARY_CLOUD_NAME` / `CLOUDINARY_API_KEY` / `CLOUDINARY_API_SECRET` | Optional; only needed for image upload in the admin area |
 | `GMAIL_USER` / `GMAIL_APP_PASSWORD` | Gmail SMTP login used to email contact-form submissions (`GMAIL_APP_PASSWORD` is a 16-char Google *app password*, never the account password) |
 | `NOTIFY_EMAIL_TO` | Inbox that receives submissions; defaults to `GMAIL_USER` |
