@@ -1,6 +1,6 @@
 import Project from '../models/Project.js';
 const slugify=s=>s.toLowerCase().trim().replace(/[^a-z0-9]+/g,'-').replace(/(^-|-$)/g,'');
-const pick=b=>{const{title,description,technologies,image,githubUrl,liveUrl,featured,year}=b;return{title,description,technologies,image,githubUrl,liveUrl,featured,year};};
+const pick=b=>{const{title,description,technologies,image,githubUrl,liveUrl,featured,year,tag,kind,product,highlights}=b;return{title,description,technologies,image,githubUrl,liveUrl,featured,year,tag,kind,product,highlights};};
 const nf=(res)=>res.status(404).json({message:'Project not found'});
 export const list=async(req,res)=>res.json(await Project.find().sort('-year -createdAt'));
 export const getOne=async(req,res)=>{const p=await Project.findById(req.params.id);return p?res.json(p):nf(res);};
