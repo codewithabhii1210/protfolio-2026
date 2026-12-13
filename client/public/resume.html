@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Abhishek Singh — Resume</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet"/>
+<style>
+  @page { size: A4; margin: 9mm 11mm; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    color: #16181d; background: #fff;
+    font-size: 10.2pt; line-height: 1.33;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px;
+    border-bottom: 2.5px solid #0c8a5f; padding-bottom: 10px; }
+  h1 { font-family: 'Space Grotesk', 'Inter', sans-serif; font-size: 25pt; letter-spacing: -0.5px; line-height: 1.05; }
+  .role { color: #0c8a5f; font-weight: 600; font-size: 11.5pt; margin-top: 3px; }
+  .contact { font-size: 8.8pt; color: #444; margin-top: 7px; }
+  .contact a { color: #444; text-decoration: none; }
+  .contact span { color: #0c8a5f; padding: 0 5px; }
+  .photo { width: 74px; height: 74px; border-radius: 50%; object-fit: cover;
+    border: 2.5px solid #0c8a5f; flex-shrink: 0; }
+  h2 { font-family: 'Space Grotesk', 'Inter', sans-serif; font-size: 10.5pt; text-transform: uppercase;
+    letter-spacing: 1.6px; color: #0c8a5f; margin: 6px 0 3px;
+    border-bottom: 1px solid #dfe3e8; padding-bottom: 2px; }
+  p.summary { color: #333; }
+  .row { display: flex; gap: 10px; }
+  .row .yr { flex: 0 0 92px; font-weight: 600; color: #0c8a5f; font-size: 9.5pt; padding-top: 1px; }
+  .row .body { flex: 1; }
+  .row .body b { font-size: 10.5pt; }
+  .row .body small { display: block; color: #555; font-size: 9.3pt; }
+  .row + .row { margin-top: 5px; }
+  ul { padding-left: 15px; margin-top: 2px; }
+  li { margin-bottom: 1px; }
+  li::marker { color: #0c8a5f; }
+  .proj { margin-bottom: 4px; }
+  .proj .top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .proj .top b { font-size: 10.5pt; }
+  .proj .top em { font-style: normal; font-size: 8.8pt; color: #666; }
+  .proj .meta { font-size: 9.2pt; color: #0c8a5f; font-weight: 600; margin: 1px 0 2px; }
+  .proj .meta em { font-style: normal; color: #666; font-weight: 500; }
+  .skills { display: grid; grid-template-columns: 118px 1fr; row-gap: 3px; column-gap: 8px; }
+  .skills dt { font-weight: 600; color: #16181d; }
+  .skills dd { color: #333; }
+  .achv b { font-size: 10.3pt; }
+  .achv .tag { color: #0c8a5f; font-weight: 600; }
+  .foot { margin-top: 6px; font-size: 8.2pt; color: #888; text-align: center;
+    border-top: 1px solid #dfe3e8; padding-top: 4px; }
+</style>
+</head>
+<body>
+
+<div class="head">
+  <div>
+    <h1>Abhishek Singh</h1>
+    <p class="role">Full-Stack Developer · Computer Science Undergraduate</p>
+    <p class="contact">
+      Bhopal, MP, India<span>·</span>
+      <a href="mailto:abhisingh12102007@gmail.com">abhisingh12102007@gmail.com</a><span>·</span>
+      +91 74404 97125<span>·</span>
+      <a href="https://www.linkedin.com/in/abhisheksingh1210">linkedin.com/in/abhisheksingh1210</a><span>·</span>
+      <a href="https://github.com/codewithabhii1210">github.com/codewithabhii1210</a>
+    </p>
+  </div>
+  <img class="photo" src="profile.jpg" alt="Abhishek Singh"/>
+</div>
+
+<h2>Profile</h2>
+<p class="summary">Computer Science undergraduate at LNCT Group of Colleges, Bhopal, building full-stack web applications end to end. 400+ coding problems solved with a 100-day LeetCode streak. Top 10 Team Lead at HackWave 3.0 among 1,521 teams.</p>
+
+<h2>Education</h2>
+<div class="row">
+  <div class="yr">2025 – 2029</div>
+  <div class="body"><b>B.Tech, Computer Science Engineering</b>
+    <small>LNCT Group of Colleges, Bhopal · Second Year Undergraduate</small></div>
+</div>
+<div class="row">
+  <div class="yr">2025</div>
+  <div class="body"><b>Senior Secondary — Class XII</b>
+    <small>K V Bhind, Bhind · 79.6%</small></div>
+</div>
+<div class="row">
+  <div class="yr">2023</div>
+  <div class="body"><b>Secondary — Class X</b>
+    <small>EMHSS, Bhind</small></div>
+</div>
+
+<h2>Projects</h2>
+
+<div class="proj">
+  <div class="top"><b>NexHeal — Self-Healing E2E Testing Engine</b><em>2026 · Team Lead</em></div>
+  <div class="meta">React · Node.js · Playwright · MongoDB · Socket.io · AI Reasoning <em>· hackwave-neuralx.vercel.app</em></div>
+  <ul>
+    <li>Intent-aware testing engine that replaces brittle CSS selectors with high-level user outcomes; an AI reasoning engine re-finds elements mid-run when the UI changes.</li>
+    <li>Live Chaos Mode mutates the UI mid-run and auto-heals selectors in milliseconds; Smart Triage separates harmless UI edits from genuine regressions.</li>
+    <li><b>Top 10 Grand Finalist at HackWave 3.0</b> — built and presented to the judges from 1,521 competing teams.</li>
+  </ul>
+</div>
+
+<div class="proj">
+  <div class="top"><b>SevenHeaven — Luxury E-commerce Storefront</b><em>2026</em></div>
+  <div class="meta">React 19 · Vite · Context API · Node.js · Express · MongoDB · Razorpay <em>· sevenheaven-plum.vercel.app</em></div>
+  <ul>
+    <li>Full production redesign of sevenheaven.co.in — cart, wishlist, auth and language state managed with Context API.</li>
+    <li>Razorpay online payments plus cash-on-delivery checkout; JWT authentication with an admin panel for products and orders.</li>
+  </ul>
+</div>
+
+<div class="proj">
+  <div class="top"><b>SehatSaarthi — Digital Healthcare Platform</b><em>2026 · SIH</em></div>
+  <div class="meta">React · Tailwind CSS · Node.js · Express · MongoDB · Socket.io · JWT · i18next <em>· sehatsaarthi-app.vercel.app</em></div>
+  <ul>
+    <li>Role-based dashboards for patient, ASHA health worker, doctor and district admin — teleconsultation, triage, referrals and immunisation tracking.</li>
+    <li>RESTful services with Node.js/Express, real-time queue updates over Socket.io, multilingual interface with i18next for rural reach.</li>
+  </ul>
+</div>
+
+<h2>Technical Skills</h2>
+<dl class="skills">
+  <dt>Programming</dt><dd>Java, C, JavaScript</dd>
+  <dt>Frontend</dt><dd>HTML, CSS, React.js, Vite, Tailwind CSS</dd>
+  <dt>Backend</dt><dd>Node.js, Express.js, REST APIs</dd>
+  <dt>Databases</dt><dd>MongoDB, Mongoose, Cloudinary</dd>
+  <dt>Tools</dt><dd>Git, GitHub, VS Code, IntelliJ IDEA</dd>
+</dl>
+
+<h2>Achievements &amp; Activities</h2>
+<div class="achv">
+  <p><b>Top 10, HackWave 3.0</b> <span class="tag">· Grand Finalist</span> — Team Neural X advanced from the Top 50 to the Top 10 out of 1,521 teams at Chameli Devi Group of Institutions, Indore; presented NexHeal to the judges as Team Lead.</p>
+  <p style="margin-top:4px"><b>400+ Coding Problems</b> <span class="tag">· 100-Day LeetCode Streak</span> — consistent competitive programming across coding platforms.</p>
+  <p style="margin-top:4px"><b>Internshala Student Partner</b> <span class="tag">· Selected</span> — promoting career and internship awareness among students.</p>
+  <p style="margin-top:4px"><b>Cisco Networking Academy</b> <span class="tag">· Certification</span> — Introduction to Data Science (November 2025).</p>
+</div>
+
+<div class="foot">abhishekprotfolio.vercel.app · Resume generated from the live portfolio — December 2026</div>
+
+</body>
+</html>

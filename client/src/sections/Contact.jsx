@@ -14,6 +14,7 @@ export default function Contact(){
     <a className="crow" data-mag href={`mailto:${CONFIG.email}`}><span className="ci">@</span><span><b>Email</b><small>{CONFIG.email}</small></span></a>
     <a className="crow" data-mag href={CONFIG.linkedin} target="_blank" rel="noreferrer"><span className="ci">in</span><span><b>LinkedIn</b><small>{short(CONFIG.linkedin)}</small></span></a>
     <a className="crow" data-mag href={CONFIG.github} target="_blank" rel="noreferrer"><span className="ci">&lt;/&gt;</span><span><b>GitHub</b><small>{short(CONFIG.github)}</small></span></a>
+    <a className="crow" data-mag href="/Abhishek-Singh-Resume.pdf" download><span className="ci">CV</span><span><b>Resume</b><small>Download PDF</small></span></a>
     <p className="note">Open to internships, freelance builds and collaboration.</p>
    </div>
    <form onSubmit={submit} className="form">

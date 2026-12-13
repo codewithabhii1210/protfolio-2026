@@ -81,6 +81,16 @@ An empty link value hides that button, so a missing variable never produces a de
 Run the seed once per database: `npm run seed --prefix server`. Never prefix database
 secrets with `VITE_`; those are shipped to the browser.
 
+The downloadable resume is `client/public/Abhishek-Singh-Resume.pdf`, generated from the
+print-styled source `client/public/resume.html`. After editing the source, regenerate it
+with headless Chrome (one A4 page, no browser headers):
+
+```
+chrome --headless=new --no-pdf-header-footer \
+  --print-to-pdf=client/public/Abhishek-Singh-Resume.pdf \
+  file:///.../client/public/resume.html
+```
+
 ## Contact form notifications
 
 `POST /api/contact` answers in milliseconds. The MongoDB write and the WhatsApp +
