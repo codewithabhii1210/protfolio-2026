@@ -56,15 +56,24 @@ Client side (build time, every name must start with `VITE_`):
 
 | Name | Purpose |
 | --- | --- |
-| `VITE_GITHUB_URL`, `VITE_LINKEDIN_URL`, `VITE_EMAIL`, `VITE_PHOTO` | Contact/social links and photo |
-| `VITE_NEURALX_GITHUB`, `VITE_NEURALX_LIVE` | NexHeal project buttons (env names kept as-is) |
-| `VITE_SEVENHEAVEN_GITHUB`, `VITE_SEVENHEAVEN_LIVE` | SevenHeaven project buttons |
-| `VITE_SEHATSAARTHI_GITHUB`, `VITE_SEHATSAARTHI_LIVE` | SehatSaarthi project buttons |
-| `VITE_CERT_IMAGE` | Certificate image; the card stays non-interactive while empty |
+| Name | Purpose | Production value |
+| --- | --- | --- |
+| `VITE_GITHUB_URL` | GitHub link (contact + footer) | `https://github.com/codewithabhii1210` |
+| `VITE_LINKEDIN_URL` | LinkedIn link (hero, contact, footer) | `https://www.linkedin.com/in/abhisheksingh1210` |
+| `VITE_EMAIL` / `VITE_PHOTO` | Contact email and profile photo | `abhisingh12102007@gmail.com` / `/profile.jpg` |
+| `VITE_NEURALX_GITHUB`, `VITE_NEURALX_LIVE` | NexHeal fallback buttons | `https://github.com/codewithabhii1210/HackWave-neuralx` / `https://hackwave-neuralx.vercel.app` |
+| `VITE_SEVENHEAVEN_GITHUB`, `VITE_SEVENHEAVEN_LIVE` | SevenHeaven fallback buttons | `https://github.com/codewithabhii1210/sevenheaven.` / `https://sevenheaven-plum.vercel.app` |
+| `VITE_SEHATSAARTHI_GITHUB`, `VITE_SEHATSAARTHI_LIVE` | SehatSaarthi fallback buttons | `https://github.com/codewithabhii1210/SehatSaarthi` / `https://sehatsaarthi-app.vercel.app` |
+| `VITE_CERT_IMAGE` | Certificate image; the card stays non-interactive while empty | empty |
 
-The three project cards are rendered from `CONFIG.projects` in `client/src/config.js`;
-each entry's `github`/`live` falls back to the verified production URL when the matching
-`VITE_*` variable is unset.
+Every value above is optional: each line of `client/src/config.js` falls back to the
+production value in the right-hand column, so an unset variable always renders the same
+link the live site shows. Keep local `client/.env` and the Vercel environment identical —
+a local override (a wrong LinkedIn slug, say) silently changes only what you see in dev.
+
+The project cards are rendered from `GET /api/projects` (managed in the admin panel);
+when the API is unreachable or returns nothing, `Project.jsx` falls back to the curated
+cards in `CONFIG.projects`, whose `github`/`live` are shaped by the `VITE_*` variables above.
 
 An empty link value hides that button, so a missing variable never produces a dead `#` link.
 `VITE_*` values are baked in at build time — changing one requires a redeploy.
