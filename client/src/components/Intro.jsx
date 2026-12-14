@@ -23,46 +23,46 @@ export default function Intro({ onDone }) {
     tl.from(".loader", {
       scale: 0.85,
       opacity: 0,
-      duration: 0.6,
+      duration: 0.4,
       ease: "power3.out",
     })
       .from(
         ".intro-name span",
-        { yPercent: 110, duration: 0.7, stagger: 0.06, ease: "power3.out" },
-        0.3,
+        { yPercent: 110, duration: 0.5, stagger: 0.04, ease: "power3.out" },
+        0.2,
       )
       .to(
         c,
         {
           v: 100,
-          duration: 2.2,
+          duration: 1,
           ease: "power2.inOut",
           onUpdate: () => {
             num.current.textContent = Math.round(c.v);
             bar.current.style.strokeDashoffset = 100 - c.v;
           },
         },
-        0.2,
+        0.15,
       )
       .to(
         ".loader",
-        { scale: 0.7, opacity: 0, duration: 0.5, ease: "power3.in" },
-        "+=.15",
+        { scale: 0.7, opacity: 0, duration: 0.4, ease: "power3.in" },
+        "+=.1",
       )
       .to(
         ".intro-name span",
-        { yPercent: -110, duration: 0.4, stagger: 0.03 },
+        { yPercent: -110, duration: 0.3, stagger: 0.02 },
         "<",
       )
       .addLabel("open")
       .to(
         ".curtain.top",
-        { yPercent: -100, duration: 1, ease: "expo.inOut" },
+        { yPercent: -100, duration: 0.8, ease: "expo.inOut" },
         "open",
       )
       .to(
         ".curtain.bot",
-        { yPercent: 100, duration: 1, ease: "expo.inOut" },
+        { yPercent: 100, duration: 0.8, ease: "expo.inOut" },
         "open",
       );
     return () => {
