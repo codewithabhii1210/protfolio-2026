@@ -20,7 +20,7 @@ const fromApi = list => list.map(p => ({
 function ProjectCard({ p }) {
   return (
     <article className="card pcard" data-tilt data-reveal data-cursor="view">
-      {p.image && <img className="pc-img" src={p.image} alt={`${p.name} preview`} width="1200" height="750" loading="lazy" />}
+      {p.image && <img className="pc-img" src={p.image} alt={`${p.name} preview`} width="800" height="500" loading="lazy" />}
       <div className="pc-head">
         <p className="tag"><span className="dot" />{p.tag}</p>
         <small className="pc-year">{p.year}</small>

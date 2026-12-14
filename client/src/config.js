@@ -8,7 +8,7 @@ export const CONFIG={
  email:e.VITE_EMAIL||'abhisingh12102007@gmail.com',
  phone:e.VITE_PHONE||'+91 74404 97125',
  whatsapp:e.VITE_WHATSAPP_URL||'https://wa.me/917440497125',
- photo:e.VITE_PHOTO||'/profile.jpg',
+ photo:e.VITE_PHOTO||'/profile.webp',
  certImage:e.VITE_CERT_IMAGE||'',
  problemsSolved:400,streakDays:100,
  projects:[
@@ -28,7 +28,7 @@ export const CONFIG={
    ],
    github:e.VITE_NEURALX_GITHUB||'https://github.com/codewithabhii1210/HackWave-neuralx',
    live:e.VITE_NEURALX_LIVE||'https://hackwave-neuralx.vercel.app',
-   image:'/projects/neuralx.jpg'
+   image:'/projects/neuralx.webp'
   },
   {
    id:'sevenheaven',
@@ -46,7 +46,7 @@ export const CONFIG={
    ],
    github:e.VITE_SEVENHEAVEN_GITHUB||'https://github.com/codewithabhii1210/sevenheaven.',
    live:e.VITE_SEVENHEAVEN_LIVE||'https://sevenheaven-plum.vercel.app',
-   image:'/projects/sevenheaven.jpg'
+   image:'/projects/sevenheaven.webp'
   },
   {
    id:'sehatsaarthi',
@@ -65,7 +65,7 @@ export const CONFIG={
    ],
    github:e.VITE_SEHATSAARTHI_GITHUB||'https://github.com/codewithabhii1210/SehatSaarthi',
    live:e.VITE_SEHATSAARTHI_LIVE||'https://sehatsaarthi-app.vercel.app',
-   image:'/projects/sehatsaarthi.jpg'
+   image:'/projects/sehatsaarthi.webp'
   }
  ]
 };

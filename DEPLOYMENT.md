@@ -60,7 +60,7 @@ Client side (build time, every name must start with `VITE_`):
 | --- | --- | --- |
 | `VITE_GITHUB_URL` | GitHub link (contact + footer) | `https://github.com/codewithabhii1210` |
 | `VITE_LINKEDIN_URL` | LinkedIn link (hero, contact, footer) | `https://www.linkedin.com/in/abhisheksingh1210` |
-| `VITE_EMAIL` / `VITE_PHOTO` | Contact email and profile photo | `abhisingh12102007@gmail.com` / `/profile.jpg` |
+| `VITE_EMAIL` / `VITE_PHOTO` | Contact email and profile photo | `abhisingh12102007@gmail.com` / `/profile.webp` |
 | `VITE_NEURALX_GITHUB`, `VITE_NEURALX_LIVE` | NexHeal fallback buttons | `https://github.com/codewithabhii1210/HackWave-neuralx` / `https://hackwave-neuralx.vercel.app` |
 | `VITE_SEVENHEAVEN_GITHUB`, `VITE_SEVENHEAVEN_LIVE` | SevenHeaven fallback buttons | `https://github.com/codewithabhii1210/sevenheaven.` / `https://sevenheaven-plum.vercel.app` |
 | `VITE_SEHATSAARTHI_GITHUB`, `VITE_SEHATSAARTHI_LIVE` | SehatSaarthi fallback buttons | `https://github.com/codewithabhii1210/SehatSaarthi` / `https://sehatsaarthi-app.vercel.app` |
