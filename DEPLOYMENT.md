@@ -91,6 +91,20 @@ chrome --headless=new --no-pdf-header-footer \
   file:///.../client/public/resume.html
 ```
 
+## Troubleshooting: stale site after a push
+
+GitHub may report the Vercel deployment as complete while `abhishekprotfolio.vercel.app`
+still serves the previous build (its edge cache can hold the old HTML for a long time).
+The `*-git-main-*` alias URL always has the latest build — compare against it, then force a
+refresh:
+
+```
+vercel alias set abhishekprotfolio-git-main-abhishek-singh-projects1.vercel.app abhishekprotfolio.vercel.app --scope abhishek-singh-projects1
+```
+
+The domain is a pure alias (not in `vercel domains`); production URL for the project is
+`abhishekprotfolio-chi.vercel.app`.
+
 ## Contact form notifications
 
 `POST /api/contact` answers in milliseconds. The MongoDB write and the WhatsApp +

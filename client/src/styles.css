@@ -25,7 +25,7 @@ h1{font-size:clamp(2.2rem,7vw,5.5rem);line-height:1;letter-spacing:-.03em}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 .hero{isolation:isolate}
 .role{color:var(--ac);font-size:1.25rem;min-height:1.6em}.role span{display:inline-block;animation:rin .6s both}
-@keyframes rin{from{opacity:0;transform:translateY(10px)}}
+@keyframes rin{from{transform:translateY(10px)}}
 .cursor{display:none;position:fixed;left:0;top:0;width:14px;height:14px;margin:-7px;border-radius:50%;background:var(--fg);pointer-events:none;z-index:100;place-items:center;color:#04110c;font-size:.75rem;font-weight:700;mix-blend-mode:normal;transition:width .3s,height .3s,margin .3s,background .3s}
 @media(hover:hover) and (pointer:fine){.cursor{display:grid}body,a,button{cursor:none}}
 .cursor[data-state=link]{width:48px;height:48px;margin:-24px;background:#7cf5c833;border:1px solid var(--ac)}

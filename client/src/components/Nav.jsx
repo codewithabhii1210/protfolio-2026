@@ -8,7 +8,7 @@ export default function Nav(){
   bar.current.style.transform=`scaleX(${h>0?y/h:0})`;nav.current.classList.toggle('hide',y>last&&y>200&&!menuOpen);last=y;};
   addEventListener('scroll',f,{passive:true});return()=>removeEventListener('scroll',f);},[menuOpen]);
  const closeMenu=()=>setMenuOpen(false);
- return(<header ref={nav} className={`nav ${menuOpen?'open':''}`}><span ref={bar} className="progress"/><a href="#top" className="logo" aria-label="Home" onClick={closeMenu}>AS</a>
+ return(<header ref={nav} className={`nav ${menuOpen?'open':''}`}><span ref={bar} className="progress"/><a href="#top" className="logo" aria-label="AS home" onClick={closeMenu}>AS</a>
   <button type="button" className={`nav-toggle ${menuOpen?'active':''}`} aria-label={menuOpen?'Close menu':'Open menu'} aria-expanded={menuOpen} onClick={()=>setMenuOpen(o=>!o)}>
     <span/>
     <span/>
